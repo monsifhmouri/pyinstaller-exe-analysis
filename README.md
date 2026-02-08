@@ -1,3 +1,7 @@
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-blue?style=flat-square&logo=telegram)](http://t.me/monstr_m1nd)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-purple?style=flat-square&logo=instagram)](https://www.instagram.com/httpx.mrmonsif/)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook)](http://facebook.com/https.monsifhmouri)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/monsifhmouri/)
 ### PyInstaller EXE Analysis Toolkit
 
 This repository provides a simple workflow to extract and analyze Python executables (`.exe`) built with **PyInstaller**
